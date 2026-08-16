@@ -1,3 +1,5 @@
+
+
 # **MS4D-Net: Multitask-Based Semi-Supervised Semantic Segmentation Framework with Perturbed Dual Mean Teachers for Building Damage Assessment from High-Resolution Remote Sensing Imagery**
 
 This is a PyTorch implementation of a semi-supervised learning framework for building damage assessment. The manuscript can be visited via https://www.mdpi.com/2072-4292/15/2/478.
@@ -20,7 +22,7 @@ You need to first generate lists of pre- and post-image/label files and place as
 ```
 ## 2. Code
 ### Installation
-The code is developed using Python 3.7 with PyTorch 1.9.1. The code is developed and tested using singel RTX 2080 Ti GPU.
+The code is developed using Python 3.8 with PyTorch 1.9.0. The code is developed and tested using singel RTX 2080 Ti GPU.
 
 **(1) Clone this repo.**
 ```
@@ -59,5 +61,3 @@ If this repo is useful in your research, please kindly consider citing our paper
 ```
 
 **If our work give you some insights and hints, star me please! Thank you~**
-
-
